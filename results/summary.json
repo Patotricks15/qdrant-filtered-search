@@ -1,0 +1,114 @@
+{
+  "dataset": "scifact",
+  "rows": [
+    {
+      "mode": "index_before_ingest",
+      "requested_fraction": 0.01,
+      "actual_fraction": 0.0071387227474435655,
+      "overlap10": 1.0,
+      "mean_returned": 10.0,
+      "fraction_underfilled": 0.0,
+      "ms_per_query": 0.6404308499986655
+    },
+    {
+      "mode": "index_before_ingest",
+      "requested_fraction": 0.05,
+      "actual_fraction": 0.045147597916264715,
+      "overlap10": 0.9996666666666666,
+      "mean_returned": 10.0,
+      "fraction_underfilled": 0.0,
+      "ms_per_query": 0.7754745966667542
+    },
+    {
+      "mode": "index_before_ingest",
+      "requested_fraction": 0.1,
+      "actual_fraction": 0.09511865714836967,
+      "overlap10": 0.9963333333333334,
+      "mean_returned": 10.0,
+      "fraction_underfilled": 0.0,
+      "ms_per_query": 0.7200472066688235
+    },
+    {
+      "mode": "index_before_ingest",
+      "requested_fraction": 0.25,
+      "actual_fraction": 0.2405942504341115,
+      "overlap10": 0.9823333333333333,
+      "mean_returned": 10.0,
+      "fraction_underfilled": 0.0,
+      "ms_per_query": 0.7210202666586459
+    },
+    {
+      "mode": "index_before_ingest",
+      "requested_fraction": 0.5,
+      "actual_fraction": 0.49334362338414045,
+      "overlap10": 0.9843333333333334,
+      "mean_returned": 10.0,
+      "fraction_underfilled": 0.0,
+      "ms_per_query": 0.7153180966633954
+    },
+    {
+      "mode": "index_before_ingest",
+      "requested_fraction": 1.0,
+      "actual_fraction": 1.0,
+      "overlap10": 0.9933333333333333,
+      "mean_returned": 10.0,
+      "fraction_underfilled": 0.0,
+      "ms_per_query": 0.7375427066654083
+    },
+    {
+      "mode": "index_after_ingest",
+      "requested_fraction": 0.01,
+      "actual_fraction": 0.0071387227474435655,
+      "overlap10": 0.101,
+      "mean_returned": 3.0,
+      "fraction_underfilled": 1.0,
+      "ms_per_query": 0.5310545433409667
+    },
+    {
+      "mode": "index_after_ingest",
+      "requested_fraction": 0.05,
+      "actual_fraction": 0.045147597916264715,
+      "overlap10": 0.0003333333333333334,
+      "mean_returned": 1.0,
+      "fraction_underfilled": 1.0,
+      "ms_per_query": 0.5482265199922646
+    },
+    {
+      "mode": "index_after_ingest",
+      "requested_fraction": 0.1,
+      "actual_fraction": 0.09511865714836967,
+      "overlap10": 0.4633333333333333,
+      "mean_returned": 10.0,
+      "fraction_underfilled": 0.0,
+      "ms_per_query": 0.6297640966658946
+    },
+    {
+      "mode": "index_after_ingest",
+      "requested_fraction": 0.25,
+      "actual_fraction": 0.2405942504341115,
+      "overlap10": 0.8220000000000001,
+      "mean_returned": 10.0,
+      "fraction_underfilled": 0.0,
+      "ms_per_query": 0.7775346066773636
+    },
+    {
+      "mode": "index_after_ingest",
+      "requested_fraction": 0.5,
+      "actual_fraction": 0.49334362338414045,
+      "overlap10": 0.9566666666666667,
+      "mean_returned": 10.0,
+      "fraction_underfilled": 0.0,
+      "ms_per_query": 1.4924482266724226
+    },
+    {
+      "mode": "index_after_ingest",
+      "requested_fraction": 1.0,
+      "actual_fraction": 1.0,
+      "overlap10": 0.9916666666666667,
+      "mean_returned": 10.0,
+      "fraction_underfilled": 0.0,
+      "ms_per_query": 0.8283465466714309
+    }
+  ],
+  "seed": 2026
+}
