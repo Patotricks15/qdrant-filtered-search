@@ -1,0 +1,51 @@
+{
+  "datasets": [
+    "scifact",
+    "nfcorpus"
+  ],
+  "payloads": [
+    "uniform",
+    "projection"
+  ],
+  "modes": [
+    "before",
+    "after"
+  ],
+  "scans_kb": [
+    10,
+    10000
+  ],
+  "seeds": [
+    2026,
+    2027,
+    2028
+  ],
+  "fractions": [
+    0.01,
+    0.05,
+    0.1,
+    0.25,
+    0.5,
+    1.0
+  ],
+  "ef": [
+    32,
+    128
+  ],
+  "threads": 3,
+  "archives": {
+    "scifact": "536e14446a0ba56ed1398ab1055f39fe852686ecad24a6306c80c490fa8e0165",
+    "nfcorpus": "efe5be03f8c5b86a5870102d0599d227c8c6e2484328e68c6522560385671b0b"
+  },
+  "embeddings": {
+    "scifact": "639bdd9c4fce1f6f4719883f65b7dd339b968f4c36ba8980c01d106c700435f5",
+    "nfcorpus": "31315b0e96c08ccbc8349de4cdf57469b66bfd2c909454756eff3b415e373cb4"
+  },
+  "qdrant": {
+    "title": "qdrant - vector search engine",
+    "version": "1.21.0",
+    "commit": "59dc45d1027ff33546093a6448b28a53d719544b"
+  },
+  "python": "3.12.3",
+  "numpy": "2.5.5"
+}

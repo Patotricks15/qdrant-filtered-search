@@ -1,0 +1,322 @@
+{
+  "dataset": "nfcorpus",
+  "payload": "uniform",
+  "index_timing": "after",
+  "full_scan_threshold_kb": 10,
+  "seed": 2026,
+  "n_queries": 323,
+  "rows": [
+    {
+      "requested_fraction": 0.01,
+      "actual_fraction": 0.007707129094412331,
+      "eligible": 28,
+      "ef": 32,
+      "recall_at_10": {
+        "mean": 0.04179566563467492,
+        "query_bootstrap_95": [
+          0.03653250773993808,
+          0.04736842105263158
+        ]
+      },
+      "underfilled_fraction": {
+        "mean": 1.0,
+        "query_bootstrap_95": [
+          1.0,
+          1.0
+        ]
+      },
+      "mean_returned": 1.0,
+      "batch_seconds": 0.44874978000007104,
+      "exact_validation": {
+        "max_score_error": 2.419464111280689e-07,
+        "near_ties_at_10": 0
+      }
+    },
+    {
+      "requested_fraction": 0.01,
+      "actual_fraction": 0.007707129094412331,
+      "eligible": 28,
+      "ef": 128,
+      "recall_at_10": {
+        "mean": 0.04179566563467492,
+        "query_bootstrap_95": [
+          0.03653250773993808,
+          0.04736842105263158
+        ]
+      },
+      "underfilled_fraction": {
+        "mean": 1.0,
+        "query_bootstrap_95": [
+          1.0,
+          1.0
+        ]
+      },
+      "mean_returned": 1.0,
+      "batch_seconds": 0.48577484800625825,
+      "exact_validation": {
+        "max_score_error": 2.419464111280689e-07,
+        "near_ties_at_10": 0
+      }
+    },
+    {
+      "requested_fraction": 0.05,
+      "actual_fraction": 0.04459124690338563,
+      "eligible": 162,
+      "ef": 32,
+      "recall_at_10": {
+        "mean": 0.027244582043343655,
+        "query_bootstrap_95": [
+          0.02105263157894737,
+          0.03374613003095976
+        ]
+      },
+      "underfilled_fraction": {
+        "mean": 1.0,
+        "query_bootstrap_95": [
+          1.0,
+          1.0
+        ]
+      },
+      "mean_returned": 2.086687306501548,
+      "batch_seconds": 0.5027108219946967,
+      "exact_validation": {
+        "max_score_error": 2.6817626952446716e-07,
+        "near_ties_at_10": 0
+      }
+    },
+    {
+      "requested_fraction": 0.05,
+      "actual_fraction": 0.04459124690338563,
+      "eligible": 162,
+      "ef": 128,
+      "recall_at_10": {
+        "mean": 0.027244582043343655,
+        "query_bootstrap_95": [
+          0.02105263157894737,
+          0.03374613003095976
+        ]
+      },
+      "underfilled_fraction": {
+        "mean": 1.0,
+        "query_bootstrap_95": [
+          1.0,
+          1.0
+        ]
+      },
+      "mean_returned": 2.086687306501548,
+      "batch_seconds": 0.4321610549959587,
+      "exact_validation": {
+        "max_score_error": 2.6817626952446716e-07,
+        "near_ties_at_10": 0
+      }
+    },
+    {
+      "requested_fraction": 0.1,
+      "actual_fraction": 0.09771538673272777,
+      "eligible": 355,
+      "ef": 32,
+      "recall_at_10": {
+        "mean": 0.1996904024767802,
+        "query_bootstrap_95": [
+          0.17832817337461304,
+          0.2201315789473684
+        ]
+      },
+      "underfilled_fraction": {
+        "mean": 0.19504643962848298,
+        "query_bootstrap_95": [
+          0.15479876160990713,
+          0.23839009287925697
+        ]
+      },
+      "mean_returned": 8.634674922600619,
+      "batch_seconds": 0.49229926499538124,
+      "exact_validation": {
+        "max_score_error": 2.6817626952446716e-07,
+        "near_ties_at_10": 0
+      }
+    },
+    {
+      "requested_fraction": 0.1,
+      "actual_fraction": 0.09771538673272777,
+      "eligible": 355,
+      "ef": 128,
+      "recall_at_10": {
+        "mean": 0.3789473684210527,
+        "query_bootstrap_95": [
+          0.34859907120743033,
+          0.4080495356037152
+        ]
+      },
+      "underfilled_fraction": {
+        "mean": 0.19504643962848298,
+        "query_bootstrap_95": [
+          0.15479876160990713,
+          0.23839009287925697
+        ]
+      },
+      "mean_returned": 8.634674922600619,
+      "batch_seconds": 0.48181738999846857,
+      "exact_validation": {
+        "max_score_error": 2.6817626952446716e-07,
+        "near_ties_at_10": 0
+      }
+    },
+    {
+      "requested_fraction": 0.25,
+      "actual_fraction": 0.2424993118634737,
+      "eligible": 881,
+      "ef": 32,
+      "recall_at_10": {
+        "mean": 0.6328173374613002,
+        "query_bootstrap_95": [
+          0.6058823529411764,
+          0.6597523219814242
+        ]
+      },
+      "underfilled_fraction": {
+        "mean": 0.009287925696594427,
+        "query_bootstrap_95": [
+          0.0,
+          0.021671826625386997
+        ]
+      },
+      "mean_returned": 9.91640866873065,
+      "batch_seconds": 0.4132514410011936,
+      "exact_validation": {
+        "max_score_error": 3.027931213539503e-07,
+        "near_ties_at_10": 4
+      }
+    },
+    {
+      "requested_fraction": 0.25,
+      "actual_fraction": 0.2424993118634737,
+      "eligible": 881,
+      "ef": 128,
+      "recall_at_10": {
+        "mean": 0.8575851393188855,
+        "query_bootstrap_95": [
+          0.8414783281733746,
+          0.8736842105263157
+        ]
+      },
+      "underfilled_fraction": {
+        "mean": 0.009287925696594427,
+        "query_bootstrap_95": [
+          0.0,
+          0.021671826625386997
+        ]
+      },
+      "mean_returned": 9.91640866873065,
+      "batch_seconds": 0.4220367050002096,
+      "exact_validation": {
+        "max_score_error": 3.027931213539503e-07,
+        "near_ties_at_10": 4
+      }
+    },
+    {
+      "requested_fraction": 0.5,
+      "actual_fraction": 0.5006881365262869,
+      "eligible": 1819,
+      "ef": 32,
+      "recall_at_10": {
+        "mean": 0.8334365325077401,
+        "query_bootstrap_95": [
+          0.811764705882353,
+          0.8529411764705882
+        ]
+      },
+      "underfilled_fraction": {
+        "mean": 0.0,
+        "query_bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "mean_returned": 10.0,
+      "batch_seconds": 0.3956345059996238,
+      "exact_validation": {
+        "max_score_error": 3.303158569445408e-07,
+        "near_ties_at_10": 5
+      }
+    },
+    {
+      "requested_fraction": 0.5,
+      "actual_fraction": 0.5006881365262869,
+      "eligible": 1819,
+      "ef": 128,
+      "recall_at_10": {
+        "mean": 0.9628482972136223,
+        "query_bootstrap_95": [
+          0.9544891640866875,
+          0.9702786377708977
+        ]
+      },
+      "underfilled_fraction": {
+        "mean": 0.0,
+        "query_bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "mean_returned": 10.0,
+      "batch_seconds": 0.40922301200043876,
+      "exact_validation": {
+        "max_score_error": 3.303158569445408e-07,
+        "near_ties_at_10": 5
+      }
+    },
+    {
+      "requested_fraction": 1.0,
+      "actual_fraction": 1.0,
+      "eligible": 3633,
+      "ef": 32,
+      "recall_at_10": {
+        "mean": 0.9244582043343654,
+        "query_bootstrap_95": [
+          0.9089705882352941,
+          0.9386996904024769
+        ]
+      },
+      "underfilled_fraction": {
+        "mean": 0.0,
+        "query_bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "mean_returned": 10.0,
+      "batch_seconds": 0.3581255480021355,
+      "exact_validation": {
+        "max_score_error": 3.708862305051852e-07,
+        "near_ties_at_10": 6
+      }
+    },
+    {
+      "requested_fraction": 1.0,
+      "actual_fraction": 1.0,
+      "eligible": 3633,
+      "ef": 128,
+      "recall_at_10": {
+        "mean": 0.9904024767801857,
+        "query_bootstrap_95": [
+          0.9860681114551083,
+          0.9941176470588236
+        ]
+      },
+      "underfilled_fraction": {
+        "mean": 0.0,
+        "query_bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "mean_returned": 10.0,
+      "batch_seconds": 0.38284202199429274,
+      "exact_validation": {
+        "max_score_error": 3.708862305051852e-07,
+        "near_ties_at_10": 6
+      }
+    }
+  ]
+}
